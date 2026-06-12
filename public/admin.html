@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<script src="js/admin.js"></script>
+<body>
+
+<div class="navbar">
+    <h2>Feedback Collection System</h2>
+
+    <a href="dashboard.html">Dashboard</a>
+    <a href="feedback.html">Add Feedback</a>
+    <a href="view-feedback.html">View Feedback</a>
+    <a href="admin.html">Admin</a>
+    <a href="analytics.html">Analytics</a>
+    <a href="login.html">Logout</a>
+</div>
+
+<!-- Rest of page content -->
+
+<div class="Dashboard">
+
+    <h1>📊 Admin Dashboard</h1>
+
+    <div class="cards">
+        <div class="card">
+        <h3>Total Feedback</h3>
+        <p id="users">0</p>
+        </div>
+        <div class="card">
+            <h2>Total Feedback</h2>
+            <p id="feedback">0</p>
+        </div>
+    
+
+    <div class="card">
+        <h3>Average Rating</h3>
+        <p id="averageRating">⭐ 5.0</p>
+    </div>
+
+    </div>
+    <script src="js/admin.js"></script>
+
+    <button onclick="location.href='view-feedback.html'">
+        view All Feedback
+    </button>
+
+</div>
+
+</body>
+</html>

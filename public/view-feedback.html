@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Feedback</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>Feedback Collection System</h2>
+
+    <a href="dashboard.html">Dashboard</a>
+    <a href="feedback.html">Add Feedback</a>
+    <a href="view-feedback.html">View Feedback</a>
+    <a href="admin.html">Admin</a>
+    <a href="analytics.html">Analytics</a>
+    <a href="login.html">Logout</a>
+    
+</div>
+
+<!-- Rest of page content -->
+
+<div class="feedback-container">
+
+    <h2>Feedback Records</h2>
+    <input type="text" 
+    id="searchInput"
+    placeholder="Search by Name..."
+    onkeyup="searchFeedback()">
+
+    <table border="1">
+        <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Category</th>
+            <th>Message</th>
+            <th>Action</th>
+        </tr>
+        </thead>
+        <tbody id="tableBody">
+
+        </tbody>
+    </table>
+
+</div>
+<script src="js/viewFeedback.js"></script>
+
+</body>
+</html>

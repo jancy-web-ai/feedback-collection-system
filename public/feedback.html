@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Submit Feedback</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<div class="navbar">
+    <h2>Feedback Collection System</h2>
+
+    <a href="dashboard.html">Dashboard</a>
+    <a href="feedback.html">Add Feedback</a>
+    <a href="view-feedback.html">View Feedback</a>
+    <a href="admin.html">Admin</a>
+    <a href="analytics.html">Analytics</a>
+    <a href="login.html">Logout</a>
+</div>
+
+<!-- Rest of page content -->
+
+
+
+<div class="container">
+
+    <h2>Submit Feedback</h2>
+
+    <form action="/feedback" method="POST">
+
+        <input type="text"
+               name="name"
+               placeholder="Your Name"
+               required>
+
+        <input type="email"
+               name="email"
+               placeholder="Your Email"
+               required>
+
+        <input type="text"
+               name="department"
+               placeholder="Department"
+               required>
+
+        <select name="category" required>
+            <option value="">Select Category</option>
+            <option>Website</option>
+            <option>Service</option>
+            <option>Product</option>
+            <option>Support</option>
+        </select>
+
+        <br><br>
+
+        <label>Rating</label>
+        <select name="rating">
+            <option value="5"> ⭐⭐⭐⭐⭐ Excellent</option>
+            <option value="4"> ⭐⭐⭐⭐ Good</option>
+            <option value="3"> ⭐⭐⭐ Average</option> 
+            <option value="2"> ⭐⭐ Poor</option> 
+            <option value="1"> ⭐ Very Poor</option>  
+        </select>
+
+        <br><br>
+
+        <textarea
+            name="message"
+            placeholder="Write your feedback here..."
+            rows="5"
+            cols="30"
+            required></textarea>
+
+        <br><br>
+
+        <button type="submit">
+            Submit Feedback
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
